@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/main.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <div class="frame">
+      <div class="main_frame">
+        <div class="left_frame">
+          <div class="left_1">
+            <div class="left_1_img">
+              <img src="/author/images/myimg.jpeg" alt="" />
+            </div>
+            <div class="let_1_name"><%=user.name%></div>
+            <div class="left_1_job"><%=user.profession%></div>
+            <div class="left_1_icon">
+              <a href="" class="link_href">
+                <div class="icon">
+                  <img
+                    src="/author/icon/Icons-facebook.svg"
+                    alt=""
+                    class="icon-1"
+                  />
+                </div>
+              </a>
+              <a href="" class="link_href">
+                <div class="icon">
+                  <img
+                    src="/author/icon/Icons-instagram.svg"
+                    alt=""
+                    class="icon-1"
+                  />
+                </div>
+              </a>
+              <a href="" class="link_href">
+                <div class="icon">
+                  <img
+                    src="/author/icon/Icons-twitter.svg"
+                    alt=""
+                    class="icon-1"
+                  />
+                </div>
+              </a>
+              <a href="" class="link_href">
+                <div class="icon">
+                  <img
+                    src="/author/icon/Icons-linkedin.svg"
+                    alt=""
+                    class="icon-1"
+                  />
+                </div>
+              </a>
+              <a href="" class="link_href">
+                <div class="icon">
+                  <img
+                    src="/author/icon/Icons-Youtube.svg"
+                    alt=""
+                    class="icon-1"
+                  />
+                </div>
+              </a>
+              <a href="" class="link_href">
+                <div class="icon">
+                  <img
+                    src="/author/icon/Icons-dribbble.svg"
+                    alt=""
+                    class="icon-1"
+                  />
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="marginer"></div>
+          <div class="left_2">
+            <div class="left_2_item">
+              <span class="key">Age:</span>
+              <span class="user_age"><%=user.age %></span>
+            </div>
+            <div class="left_2_item">
+              <span class="key">Residence:</span>
+              <span class="value"><%=user.residence %></span>
+            </div>
+            <div class="left_2_item">
+              <span class="key">Freelance:</span>
+              <span class="value available">Available</span>
+            </div>
+            <div class="left_2_item">
+              <span class="key">Adress:</span>
+              <span class="value"><%=user.adress %></span>
+            </div>
+          </div>
+          <div class="marginer"></div>
+          <div class="left_3">
+            <div class="left_3_tittle">Languages</div>
+            <div class="left_3_item">
+              <div class="left_3_info">
+                <span><%=user.languages[1]%></span>
+                <span>100%</span>
+              </div>
+              <div class="progress_bar">
+                <div class="border" style="width: 100%"></div>
+              </div>
+            </div>
+            <div class="left_3_item">
+              <div class="left_3_info">
+                <span><%=user.languages[2]%></span>
+                <span>80%</span>
+              </div>
+              <div class="progress_bar">
+                <div class="border" style="width: 80%"></div>
+              </div>
+            </div>
+            <div class="left_3_item">
+              <div class="left_3_info">
+                <span><%=user.languages[1]%></span>
+                <span>50%</span>
+              </div>
+              <div class="progress_bar">
+                <div class="border" style="width: 50%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="marginer"></div>
+          <div class="left_4">
+            <div class="left_3_tittle">Skills</div>
+            <div class="left_3_item">
+              <div class="left_3_info">
+                <span><%=user.skills[1]%></span>
+                <span>90%</span>
+              </div>
+              <div class="progress_bar">
+                <div class="border" style="width: 90%"></div>
+              </div>
+            </div>
+            <div class="left_3_item">
+              <div class="left_3_info">
+                <span><%=user.skills[2]%></span>
+                <span>85%</span>
+              </div>
+              <div class="progress_bar">
+                <div class="border" style="width: 85%"></div>
+              </div>
+            </div>
+            <div class="left_3_item">
+              <div class="left_3_info">
+                <span><%=user.skills[3]%></span>
+                <span>80%</span>
+              </div>
+              <div class="progress_bar">
+                <div class="border" style="width: 80%"></div>
+              </div>
+            </div>
+            <div class="left_3_item">
+              <div class="left_3_info">
+                <span><%=user.skills[4]%></span>
+                <span>75%</span>
+              </div>
+              <div class="progress_bar">
+                <div class="border" style="width: 75%"></div>
+              </div>
+            </div>
+            <div class="left_3_item">
+              <div class="left_3_info">
+                <span><%=user.skills[5]%></span>
+                <span>85%</span>
+              </div>
+              <div class="progress_bar">
+                <div class="border" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="marginer"></div>
+          <div class="left_5">
+            <div class="left_5_tittle">Extra Skills</div>
+            <div class="left_5_item">
+              <img src="/author/icon/Icons.svg" alt="" />
+              <span><%=user.extra_skills[1]%></span>
+            </div>
+            <div class="left_5_item">
+              <img src="/author/icon/Icons.svg" alt="" />
+              <span><%=user.extra_skills[2]%></span>
+            </div>
+            <div class="left_5_item">
+              <img src="/author/icon/Icons.svg" alt="" />
+              <span><%=user.extra_skills[3]%></span>
+            </div>
+          </div>
+          <div class="marginer"></div>
+        </div>
+
+        <div class="midd_frame">
+          <div class="midd_top">
+            <div class="midd_top_left">
+              <h1 class="midd_top_title"><%=user.work_place%></h1>
+              <p class="midd_top_desc"><%=user.about_me%></p>
+              <a href="#" class="hire_btn">
+                <span>HIRE ME</span>
+                <img src="/author/btn-icon/Vector.svg" alt="" />
+              </a>
+            </div>
+
+            <div class="midd_top_right">
+              <img src="/author/images/image.png" alt="" />
+            </div>
+
+            <div class="shape circle_yellow_1"></div>
+            <div class="shape circle_green_1"></div>
+            <div class="shape circle_green_2"></div>
+            <div class="shape circle_yellow_2"></div>
+            <div class="shape square_blue"></div>
+            <div class="shape square_yellow"></div>
+            <div class="shape triangle_red"></div>
+          </div>
+          <div class="midd_bot">
+            <!-- Sarlavha va qisqa tavsif -->
+            <div class="midd_bot_header">
+              <h2 class="midd_bot_title">My Services</h2>
+              <p class="midd_bot_desc"><%=user.service_desc%></p>
+            </div>
+
+            <!-- 6 ta xizmat kartochkalari (3x2 grid) -->
+            <div class="services_grid">
+              <div class="service_card">
+                <img src="/author/box_images/okomp.png" alt="" />
+                <div class="card_title">Web Development</div>
+                <div class="card_desc">Blog, E-Commerce</div>
+              </div>
+
+              <div class="service_card">
+                <img src="/author/box_images/komp.png" alt="" />
+                <div class="card_title">UI/UX Design</div>
+                <div class="card_desc">Mobile App, Website Design</div>
+              </div>
+
+              <div class="service_card">
+                <img src="/author/box_images/microphone.png" alt="" />
+                <div class="card_title">Sound Design</div>
+                <div class="card_desc">Voice Over, Beat Making</div>
+              </div>
+
+              <div class="service_card">
+                <img src="/author/box_images/komp2.png" alt="" />
+                <div class="card_title">Game Design</div>
+                <div class="card_desc">Character Design, Props & Objects</div>
+              </div>
+
+              <div class="service_card">
+                <img src="/author/box_images/people.png" alt="" />
+                <div class="card_title">Photography</div>
+                <div class="card_desc">Portrait, Product Photography</div>
+              </div>
+
+              <!-- 6-kartochka (Advertising) -->
+              <div class="service_card advertising">
+                <div class="card_title">Advertising</div>
+                <div class="card_desc">
+                  Lorem Ipsum Dolor Sit Amet, Consectetur Adipiscing Elit. Vitae
+                  Nulla Diam In Ac Dictum A Urna Viverra Morbi.
+                </div>
+                <a href="#" class="order_link">ORDER NOW &gt;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="right_frame">
+          <div class="right_top_icon">
+            <img src="/author/btn-icon/Icons_Contrast.svg" alt="" />
+          </div>
+          <div class="right_menu">
+            <a href="" class="menu_item active">
+              <div class="tooltip">Home</div>
+              <img src="/author/btn-icon/Icons_Home.svg" alt="" />
+            </a>
+          </div>
+          <a href="" class="menu_item">
+            <img src="/author/btn-icon/file-code.svg" alt="" />
+          </a>
+          <a href="" class="menu_item">
+            <img src="/author/btn-icon/Icons_cv.svg" alt="" />
+          </a>
+          <a href="" class="menu_item">
+            <img src="/author/btn-icon/Icons_Contact.svg" alt="" />
+          </a>
+          <a href="" class="menu_item">
+            <img src="/author/btn-icon/file-code.svg" alt="" />
+          </a>
+          <a href="" class="menu_item">
+            <img src="/author/btn-icon/file-code.svg" alt="" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
