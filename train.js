@@ -26,6 +26,7 @@ console.log("harf:", countLetter("e", "engineer"));
 //   "siz kuchli bo'lgan narsalarni qiling",
 //   "yoshlarga investitsiya qiling",
 //   "endi dam oling, foydasi yo'q endi(By Martin)",
+// "men 100 ga 1 100 2 odamman ",
 // ];
 // // asyn-await
 // async function maslahatBering(a) {
