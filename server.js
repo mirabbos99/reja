@@ -2,27 +2,29 @@ const http = require("http"); // CORE
 
 const mongodb = require("mongodb");
 
-let db ;
+let db;
 const connectionString =
   "mongodb+srv://Jacob:HHGkY5XcIv6zea3D@cluster0.tujytpc.mongodb.net/Reja";
 
-  mongodb.connect(connectionString,
-    {useNewUrlParser:true ,
-    useUnifiedTopology:true
-  },
-   (err, client) => {
-    if(err) console.log("ERROR on connection MongoDB");
-    else{
+mongodb.connect(connectionString,
+  {
+    useNewUrlParser: true,
+    useUnifiedTopology: true
+  }
+  ,
+  (err, client) => {
+    if (err) console.log("ERROR on connection MongoDB");
+    else {
       console.log("MongoDB connection succed");
       module.exports = client;
       const app = require("./app");
       const server = http.createServer(app);
-       let PORT = 3000;
-        server.listen(PORT, function () {
-          console.log(
-            `The server is running successfully on port: ${PORT}, http://localhost:${PORT}`,
-            );
-    });
+      let PORT = 3000;
+      server.listen(PORT, function () {
+        console.log(
+          `The server is running successfully on port: ${PORT}, http://localhost:${PORT}`,
+        );
+      });
     }
   });
 

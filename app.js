@@ -40,7 +40,7 @@ app.post("/create-item", (req, res) => {
   // res.json({ test: "create-item" });
 });
 app.get("/", function (req, res) {
-  consoel.log("user entered /")
+  console.log("user entered /")
   db.collection("plans")
     .find()
     .toArray((err, data) => {

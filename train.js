@@ -1,3 +1,28 @@
+// TASK B
+
+// Shunday, function tuzingki, bu function yagona parametrga ega bo'lib
+// string tarkibidagi sonlar miqdorini qaytarsin
+
+// Masalan: countDigits("ad2a54y79wet0sfgb9")
+// Yuqoridagi string tarkibida 7 dona raqam qatnashganligi uchun, natija 7 qaytadi
+function countDigits(items) {
+  let count = 0;
+
+  for (const item of items) {
+    // Har bir argumentni stringga aylantirib, ichidagi belgilarni tekshiramiz
+    for (const char of String(item)) {
+      if (char >= "0" && char <= "9") {
+        count++;
+      }
+    }
+  }
+
+  return count;
+}
+
+console.log(countDigits("ad2a54y79wet0sfgb9"));
+
+
 // TASK -1
 // Harf sifatida kiritilgan birinchi parametr,
 // kiritilgan ikkinchi parametr tarkibida nechta ekanligini qaytaruvchi
@@ -7,16 +32,16 @@
 // 'engineer' so'zi tarkibida 'e' harfi 3 marotaba takrorlanganligi uchun
 // 3 sonini qaytaradi
 
-function countLetter(letter, word) {
-  let count = 0;
-  for (const item of word) {
-    if (item === letter) {
-      count++;
-    }
-  }
-  return count;
-}
-console.log("harf:", countLetter("e", "engineer"));
+// function countLetter(letter, word) {
+//   let count = 0;
+//   for (const item of word) {
+//     if (item === letter) {
+//       count++;
+//     }
+//   }
+//   return count;
+// }
+// console.log("harf:", countLetter("e", "engineer"));
 
 // console.log("Jack Ma maslahatlari");
 // const list = [
