@@ -64,7 +64,7 @@ app.post("/delete-all", (req, res) => {
       res.json({ state: "delete all" });
     });
   }
-})
+});
 
 app.get("/", function (req, res) {
   console.log("user entered /")

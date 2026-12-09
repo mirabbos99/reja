@@ -1,3 +1,72 @@
+const moment = require("moment");
+
+class Shop {
+  constructor(non, lagmon, cola) {
+    this.non = non;
+    this.lagmon = lagmon;
+    this.cola = cola;
+  }
+
+  qoldiq() {
+    const time = moment().format("HH:mm");
+    console.log(
+      `Hozir ${time}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`
+    );
+  }
+
+  sotish(mahsulot, soni) {
+    const time = moment().format("HH:mm");
+    if (mahsulot === "non") {
+      if (this.non >= soni) {
+        this.non -= soni;
+        console.log(`Hozir ${time}da ${soni}ta non sotildi.`);
+      } else {
+        console.log(`Hozir ${time}da yetarli non mavjud emas!`);
+      }
+    } else if (mahsulot === "lag'mon") {
+      if (this.lagmon >= soni) {
+        this.lagmon -= soni;
+        console.log(`Hozir ${time}da ${soni}ta lag'mon sotildi.`);
+      } else {
+        console.log(`Hozir ${time}da yetarli lag'mon mavjud emas!`);
+      }
+    } else if (mahsulot === "cola") {
+      if (this.cola >= soni) {
+        this.cola -= soni;
+        console.log(`Hozir ${time}da ${soni}ta cola sotildi.`);
+      } else {
+        console.log(`Hozir ${time}da yetarli cola mavjud emas!`);
+      }
+    } else {
+      console.log(`Hozir ${time}da bunday mahsulot topilmadi!`);
+    }
+  }
+
+  qabul(mahsulot, soni) {
+    const time = moment().format("HH:mm");
+    if (mahsulot === "non") {
+      this.non += soni;
+      console.log(`Hozir ${time}da ${soni}ta non qabul qilindi.`);
+    } else if (mahsulot === "lag'mon") {
+      this.lagmon += soni;
+      console.log(`Hozir ${time}da ${soni}ta lag'mon qabul qilindi.`);
+    } else if (mahsulot === "cola") {
+      this.cola += soni;
+      console.log(`Hozir ${time}da ${soni}ta cola qabul qilindi.`);
+    } else {
+      console.log(`Hozir ${time}da bunday mahsulot mavjud emas!`);
+    }
+  }
+}
+
+const shop = new Shop(4, 5, 2);
+
+shop.qoldiq();
+shop.sotish("non", 3);
+shop.qabul("cola", 4);
+shop.qoldiq();
+
+
 // TASK B
 
 // Shunday, function tuzingki, bu function yagona parametrga ega bo'lib
@@ -5,22 +74,22 @@
 
 // Masalan: countDigits("ad2a54y79wet0sfgb9")
 // Yuqoridagi string tarkibida 7 dona raqam qatnashganligi uchun, natija 7 qaytadi
-function countDigits(items) {
-  let count = 0;
+// function countDigits(items) {
+//   let count = 0;
 
-  for (const item of items) {
-    // Har bir argumentni stringga aylantirib, ichidagi belgilarni tekshiramiz
-    for (const char of String(item)) {
-      if (char >= "0" && char <= "9") {
-        count++;
-      }
-    }
-  }
+//   for (const item of items) {
+//     // Har bir argumentni stringga aylantirib, ichidagi belgilarni tekshiramiz
+//     for (const char of String(item)) {
+//       if (char >= "0" && char <= "9") {
+//         count++;
+//       }
+//     }
+//   }
 
-  return count;
-}
+//   return count;
+// }
 
-console.log(countDigits("ad2a54y79wet0sfgb9"));
+// console.log(countDigits("ad2a54y79wet0sfgb9"));
 
 
 // TASK -1
