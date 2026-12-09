@@ -47,10 +47,13 @@
       </button>
       <button data-id="<%= item._id %>" class="delete-me btn btn-danger btn-sm">Ochirish</button>
     </div>
-  </li>
+  </li>  <%}) %>
 </ul>
+<button id="clean-all" class="btn btn-danger" style="border-radius: 20px">
+  Hamma Rejalarni O'chirish
+</button>
 </div>
-  <%}) %>
+
  
     <!-- <script>
       app.use(express.static("public"));
@@ -62,5 +65,7 @@
         inputField.focus();
       });
     </script> -->
+    <script src="https://unpkg.com/axios@1.20.0/dist/axios.min.js"></script>
+    <script src="/browser.js"></script>
   </body>
 </html>
