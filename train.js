@@ -1,70 +1,112 @@
-const moment = require("moment");
-
-class Shop {
-  constructor(non, lagmon, cola) {
-    this.non = non;
-    this.lagmon = lagmon;
-    this.cola = cola;
-  }
-
-  qoldiq() {
-    const time = moment().format("HH:mm");
-    console.log(
-      `Hozir ${time}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`
-    );
-  }
-
-  sotish(mahsulot, soni) {
-    const time = moment().format("HH:mm");
-    if (mahsulot === "non") {
-      if (this.non >= soni) {
-        this.non -= soni;
-        console.log(`Hozir ${time}da ${soni}ta non sotildi.`);
-      } else {
-        console.log(`Hozir ${time}da yetarli non mavjud emas!`);
-      }
-    } else if (mahsulot === "lag'mon") {
-      if (this.lagmon >= soni) {
-        this.lagmon -= soni;
-        console.log(`Hozir ${time}da ${soni}ta lag'mon sotildi.`);
-      } else {
-        console.log(`Hozir ${time}da yetarli lag'mon mavjud emas!`);
-      }
-    } else if (mahsulot === "cola") {
-      if (this.cola >= soni) {
-        this.cola -= soni;
-        console.log(`Hozir ${time}da ${soni}ta cola sotildi.`);
-      } else {
-        console.log(`Hozir ${time}da yetarli cola mavjud emas!`);
-      }
-    } else {
-      console.log(`Hozir ${time}da bunday mahsulot topilmadi!`);
-    }
-  }
-
-  qabul(mahsulot, soni) {
-    const time = moment().format("HH:mm");
-    if (mahsulot === "non") {
-      this.non += soni;
-      console.log(`Hozir ${time}da ${soni}ta non qabul qilindi.`);
-    } else if (mahsulot === "lag'mon") {
-      this.lagmon += soni;
-      console.log(`Hozir ${time}da ${soni}ta lag'mon qabul qilindi.`);
-    } else if (mahsulot === "cola") {
-      this.cola += soni;
-      console.log(`Hozir ${time}da ${soni}ta cola qabul qilindi.`);
-    } else {
-      console.log(`Hozir ${time}da bunday mahsulot mavjud emas!`);
-    }
-  }
+// TASK - D
+// 1-usul
+function check(a, b) {
+  if (a.length !== b.length) return false;
+  return a.split("").sort().join("") === b.split("").sort().join("");
 }
+console.log(check("mitgroup", "gmtiprou"))
+// 2-usul
+function checkContent(a, b) {
+  if (a.length !== b.length) return false;
+  const count = {};
+  for (let char of a) {
+    count[char] = (count[char] || 0) + 1;
+  }
+  for (let char of b) {
+    if (!count[char]) return false;
+    count[char]--;
+  }
+  return true;
+}
+console.log(checkContent("hello", "olleh"))
 
-const shop = new Shop(4, 5, 2);
+// TASK-C
 
-shop.qoldiq();
-shop.sotish("non", 3);
-shop.qabul("cola", 4);
-shop.qoldiq();
+// Shop nomli class tuzing, va bu class 3 xill parametr qabul qilsin.
+// Hamda classning quyidagdek 3'ta metodi bo'lsin:
+
+// 1) qoldiq
+// 2) sotish
+// 3) qabul
+
+// Har bir metod ishga tushgan vaqtda log qilinsin
+
+// MASALAN:
+// const shop = new Shop(4, 5, 2)
+
+// shop.qoldiq();
+// natija qaytishi kerak: Hozir 20: 40'da 4'ta non, 5'ta lag'mon va 2'ta cola mavjud
+
+// shop.sotish("non", 3); & shop.qabul("cola", 4); & shop.qoldiq();
+// Natija qaytishi kerak: Hozir 20:50da 1ta non, 5ta lag'mon va 6ta cola mavjud!
+
+// const moment = require("moment");
+
+// class Shop {
+//   constructor(non, lagmon, cola) {
+//     this.non = non;
+//     this.lagmon = lagmon;
+//     this.cola = cola;
+//   }
+
+//   qoldiq() {
+//     const time = moment().format("HH:mm");
+//     console.log(
+//       `Hozir ${time}da ${this.non}ta non, ${this.lagmon}ta lag'mon va ${this.cola}ta cola mavjud!`
+//     );
+//   }
+
+//   sotish(mahsulot, soni) {
+//     const time = moment().format("HH:mm");
+//     if (mahsulot === "non") {
+//       if (this.non >= soni) {
+//         this.non -= soni;
+//         console.log(`Hozir ${time}da ${soni}ta non sotildi.`);
+//       } else {
+//         console.log(`Hozir ${time}da yetarli non mavjud emas!`);
+//       }
+//     } else if (mahsulot === "lag'mon") {
+//       if (this.lagmon >= soni) {
+//         this.lagmon -= soni;
+//         console.log(`Hozir ${time}da ${soni}ta lag'mon sotildi.`);
+//       } else {
+//         console.log(`Hozir ${time}da yetarli lag'mon mavjud emas!`);
+//       }
+//     } else if (mahsulot === "cola") {
+//       if (this.cola >= soni) {
+//         this.cola -= soni;
+//         console.log(`Hozir ${time}da ${soni}ta cola sotildi.`);
+//       } else {
+//         console.log(`Hozir ${time}da yetarli cola mavjud emas!`);
+//       }
+//     } else {
+//       console.log(`Hozir ${time}da bunday mahsulot topilmadi!`);
+//     }
+//   }
+
+//   qabul(mahsulot, soni) {
+//     const time = moment().format("HH:mm");
+//     if (mahsulot === "non") {
+//       this.non += soni;
+//       console.log(`Hozir ${time}da ${soni}ta non qabul qilindi.`);
+//     } else if (mahsulot === "lag'mon") {
+//       this.lagmon += soni;
+//       console.log(`Hozir ${time}da ${soni}ta lag'mon qabul qilindi.`);
+//     } else if (mahsulot === "cola") {
+//       this.cola += soni;
+//       console.log(`Hozir ${time}da ${soni}ta cola qabul qilindi.`);
+//     } else {
+//       console.log(`Hozir ${time}da bunday mahsulot mavjud emas!`);
+//     }
+//   }
+// }
+
+// const shop = new Shop(4, 5, 2);
+
+// shop.qoldiq();
+// shop.sotish("non", 3);
+// shop.qabul("cola", 4);
+// shop.qoldiq();
 
 
 // TASK B

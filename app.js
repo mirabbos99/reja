@@ -66,6 +66,7 @@ app.post("/delete-all", (req, res) => {
   }
 });
 
+// local host 1-qadam
 app.get("/", function (req, res) {
   console.log("user entered /")
   db.collection("plans")
