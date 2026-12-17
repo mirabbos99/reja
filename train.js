@@ -1,24 +1,34 @@
+
+// TASK - F
+
+function findDoublers(str) {
+    return new Set(str).size !== str.length;
+}
+
+console.log(findDoublers("hello"));
+console.log(findDoublers("world"));
+
 // TASK - D
 // 1-usul
-function check(a, b) {
-  if (a.length !== b.length) return false;
-  return a.split("").sort().join("") === b.split("").sort().join("");
-}
-console.log(check("mitgroup", "gmtiprou"))
-// 2-usul
-function checkContent(a, b) {
-  if (a.length !== b.length) return false;
-  const count = {};
-  for (let char of a) {
-    count[char] = (count[char] || 0) + 1;
-  }
-  for (let char of b) {
-    if (!count[char]) return false;
-    count[char]--;
-  }
-  return true;
-}
-console.log(checkContent("hello", "olleh"))
+// function check(a, b) {
+//   if (a.length !== b.length) return false;
+//   return a.split("").sort().join("") === b.split("").sort().join("");
+// }
+// console.log(check("mitgroup", "gmtiprou"))
+// // 2-usul
+// function checkContent(a, b) {
+//   if (a.length !== b.length) return false;
+//   const count = {};
+//   for (let char of a) {
+//     count[char] = (count[char] || 0) + 1;
+//   }
+//   for (let char of b) {
+//     if (!count[char]) return false;
+//     count[char]--;
+//   }
+//   return true;
+// }
+// console.log(checkContent("hello", "olleh"))
 
 // TASK-C
 
